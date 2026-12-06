@@ -6,7 +6,8 @@ import {
   Phone,
   CalendarDays,
   User,
-  Pencil,
+    Pencil,
+  Trash2,
 } from "lucide-react";
 import "./LeadDetails.css";
 import Header from "../components/Header";
@@ -94,6 +95,21 @@ const LeadDetails = () => {
     }
   };
 
+  const handleDeleteLead = async () => {
+  const confirmDelete = window.confirm(
+    `Are you sure you want to delete ${lead.name}?`
+  );
+
+  if (!confirmDelete) return;
+
+  try {
+    await API.delete(`/leads/${id}`);
+    navigate("/leads");
+  } catch (err) {
+    alert(err.response?.data?.message || "Failed to delete lead.");
+  }
+};
+
   return (
     <div className="lead-details-page">
       <Header title="Lead Details" />
@@ -122,13 +138,23 @@ const LeadDetails = () => {
                 </span>
               </div>
 
-              <button
-                className="edit-lead-button"
-                onClick={() => navigate(`/leads/${id}/edit`)}
-              >
-                <Pencil size={17} />
-                Edit Lead
-              </button>
+             <div className="lead-header-actions">
+  <button
+    className="edit-lead-button"
+    onClick={() => navigate(`/leads/${id}/edit`)}
+  >
+    <Pencil size={17} />
+    Edit Lead
+  </button>
+
+  <button
+    className="delete-details-button"
+    onClick={handleDeleteLead}
+  >
+    <Trash2 size={17} />
+    Delete Lead
+  </button>
+</div>
             </div>
 
             <div className="lead-details-grid">

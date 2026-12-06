@@ -256,3 +256,35 @@
   color: #dc2626;
   font-size: 13px;
 }
+
+.lead-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.delete-details-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.delete-details-button:hover {
+  background: #fecaca;
+}
+
+@media (max-width: 600px) {
+  .lead-header-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}
