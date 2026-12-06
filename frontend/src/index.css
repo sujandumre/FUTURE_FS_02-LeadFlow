@@ -1,0 +1,148 @@
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* Global Body */
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f5f7fb;
+  color: #1e293b;
+}
+
+
+/* Global Button */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+
+/* Shared Avatar Styles */
+.admin-avatar,
+.profile-avatar {
+  width: 38px;
+  height: 38px;
+  background: #2563eb;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+
+/* Shared Profile Typography */
+.sidebar-admin h4,
+.profile-info h4 {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.sidebar-admin p,
+.profile-info p {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+
+/* Main Application Layout */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  margin-left: 260px;
+}
+
+
+/* Shared Section Header */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 15px;
+}
+
+.section-header h2 {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.section-header p {
+  font-size: 12px;
+  color: #64748b;
+}
+
+
+/* Shared Table Styles */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.leads-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.leads-table th {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 600;
+  background: #f8fafc;
+  padding: 15px;
+}
+
+.leads-table td {
+  padding: 17px 15px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 12px;
+}
+
+
+/* Shared Status Badges */
+.status-badge {
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.status-badge.new {
+  color: #2563eb;
+  background: #dbeafe;
+}
+
+.status-badge.contacted {
+  color: #c2410c;
+  background: #ffedd5;
+}
+
+.status-badge.converted {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+
+/* Responsive Main Layout */
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 75px;
+  }
+}

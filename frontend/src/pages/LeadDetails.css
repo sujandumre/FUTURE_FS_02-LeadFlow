@@ -1,0 +1,258 @@
+
+.lead-details-content {
+  padding: 30px 35px;
+}
+
+.lead-details-content > .back-button {
+  margin-bottom: 25px;
+}
+
+.lead-details-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 900px;
+}
+
+.lead-details-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.lead-avatar {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.lead-details-heading h1 {
+  font-size: 23px;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.lead-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  padding: 30px 0;
+}
+
+.detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.detail-item > svg {
+  color: #2563eb;
+  margin-top: 3px;
+}
+
+.detail-item span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.detail-item p {
+  color: #1e293b;
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 6px;
+  overflow-wrap: anywhere;
+}
+
+.lead-created-date {
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.lead-title-info {
+  flex: 1;
+}
+
+.edit-lead-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.edit-lead-button:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+  .lead-details-content {
+    padding: 20px;
+  }
+
+  .lead-details-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .lead-details-card {
+    padding: 20px;
+  }
+}
+
+
+/* Follow-up section */
+.follow-up-section {
+  padding: 22px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.follow-up-section h2,
+.lead-notes-section h2 {
+  font-size: 20px;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.follow-up-description,
+.notes-description {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.follow-up-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.follow-up-form input {
+  flex: 1;
+  min-width: 160px;
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 14px;
+  color: #334155;
+}
+
+.follow-up-form button,
+.note-form button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.follow-up-form button:hover,
+.note-form button:hover {
+  background: #1d4ed8;
+}
+
+.follow-up-form button:disabled,
+.note-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.current-follow-up {
+  margin-top: 15px;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Notes and activities */
+.lead-notes-section {
+  padding: 24px 0;
+}
+
+.note-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.note-form textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #334155;
+  resize: vertical;
+  outline: none;
+}
+
+.note-form textarea:focus,
+.follow-up-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.note-item {
+  padding: 15px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.note-item p {
+  color: #334155;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.note-item span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.no-notes {
+  padding: 18px;
+  background: #f8fafc;
+  border-radius: 8px;
+  color: #94a3b8;
+  font-size: 14px;
+  text-align: center;
+}
+
+.form-error {
+  color: #dc2626;
+  font-size: 13px;
+}
