@@ -180,3 +180,15 @@
     flex-basis: 100%;
   }
 }
+
+.lead-name-link {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.lead-name-link:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}

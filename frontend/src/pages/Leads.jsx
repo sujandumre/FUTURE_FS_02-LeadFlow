@@ -161,7 +161,15 @@ const Leads = () => {
                 <tbody>
                   {leads.map((lead) => (
                     <tr key={lead._id}>
-                      <td>{lead.name}</td>
+                     <td>
+  <Link
+    to={`/leads/${lead._id}`}
+    className="lead-name-link"
+  >
+    {lead.name}
+  </Link>
+</td>
+
                       <td>{lead.email}</td>
                       <td>{lead.phone || "—"}</td>
                       <td>{lead.source}</td>
